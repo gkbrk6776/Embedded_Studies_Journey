@@ -1,0 +1,117 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug 01: Traffic Light (Test)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/01_TrafficLight/run_tests.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/01_TrafficLight",
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",
+            "preLaunchTask": "Build 01: Traffic Light (Test)"
+        },
+        {
+            "name": "Debug 02: Button LED (Test)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/02_ButtonLED/run_tests.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/02_ButtonLED",
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",
+            "preLaunchTask": "Build 02: Button LED (Test)"
+        },
+        {
+            "name": "Debug 02: Button LED (Interactive)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/02_ButtonLED/interactive_sim.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/02_ButtonLED",
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",
+            "externalConsole": true,
+            "preLaunchTask": "Build 02: Button LED (Interactive)"
+        },
+        {
+            "name": "Debug 04: Simple Timer (Test)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/04_SimpleTimer/run_tests.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/04_SimpleTimer",
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",
+            "preLaunchTask": "Build 04: Simple Timer (Test)"
+        },
+        {
+            "name": "Debug 04: Simple Timer (Interactive)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/04_SimpleTimer/timer_sim.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/04_SimpleTimer",
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",
+            "externalConsole": true,
+            "preLaunchTask": "Build 04: Simple Timer (Interactive)"
+        },
+        {
+            "name": "Debug 05: PWM Control (Test)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/05_PWMControl/run_tests.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/05_PWMControl",
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",
+            "preLaunchTask": "Build 05: PWM Control (Test)"
+        },
+        {
+            "name": "Debug 05: PWM Control (Interactive)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/05_PWMControl/pwm_sim.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/05_PWMControl",
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",
+            "externalConsole": true,
+            "preLaunchTask": "Build 05: PWM Control (Interactive)"
+        },
+        {
+            "name": "Debug 06: UART Command (Test)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/06_UARTCommand/run_tests.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/06_UARTCommand",
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",
+            "preLaunchTask": "Build 06: UART Command (Test)"
+        },
+        {
+            "name": "Debug 06: UART Command (Interactive)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/06_UARTCommand/uart_sim.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/06_UARTCommand",
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb.exe",
+            "externalConsole": true,
+            "preLaunchTask": "Build 06: UART Command (Interactive)"
+        }
+    ]
+}

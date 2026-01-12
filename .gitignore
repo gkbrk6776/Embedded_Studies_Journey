@@ -1,0 +1,11 @@
+# Build artifacts
+*.exe
+*.o
+*.obj
+build/
+.cache/
+
+# VS Code settings that are user-specific (keep tasks/launch/extensions/settings as they are helpful for simulation)
+.vscode/ipch/
+.vscode/msvc.cache
+.vscode/browse.vc.db

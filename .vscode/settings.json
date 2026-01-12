@@ -1,0 +1,6 @@
+{
+    "cmake.configureOnOpen": false,
+    "cmake.sourceDirectory": "${workspaceFolder}",
+    "cmake.ignoreCMakeLists": true,
+    "cmake.statusbar.visibility": "hidden"
+}

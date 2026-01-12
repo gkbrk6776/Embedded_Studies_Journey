@@ -1,0 +1,135 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build 01: Traffic Light (Test)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-I01_TrafficLight/include",
+                "01_TrafficLight/src/traffic_light.c",
+                "01_TrafficLight/test/test_traffic_light.c",
+                "01_TrafficLight/test/mocks/mock_hal.c",
+                "-o",
+                "01_TrafficLight/run_tests.exe"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Build 02: Button LED (Test)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-I02_ButtonLED/include",
+                "02_ButtonLED/src/button_controller.c",
+                "02_ButtonLED/test/test_button.c",
+                "02_ButtonLED/test/mocks/mock_hal.c",
+                "-o",
+                "02_ButtonLED/run_tests.exe"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Build 02: Button LED (Interactive)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-I02_ButtonLED/include",
+                "02_ButtonLED/src/simulator_main.c",
+                "02_ButtonLED/src/button_controller.c",
+                "-o",
+                "02_ButtonLED/interactive_sim.exe",
+                "-luser32"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Build 04: Simple Timer (Test)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-I04_SimpleTimer/include",
+                "04_SimpleTimer/src/event_handler.c",
+                "04_SimpleTimer/test/test_timer.c",
+                "04_SimpleTimer/test/mocks/mock_timer.c",
+                "-o",
+                "04_SimpleTimer/run_tests.exe"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Build 04: Simple Timer (Interactive)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-I04_SimpleTimer/include",
+                "04_SimpleTimer/src/event_handler.c",
+                "04_SimpleTimer/src/simulator_main.c",
+                "-o",
+                "04_SimpleTimer/timer_sim.exe"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Build 05: PWM Control (Test)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-I05_PWMControl/include",
+                "05_PWMControl/src/pwm_controller.c",
+                "05_PWMControl/test/test_pwm.c",
+                "-o",
+                "05_PWMControl/run_tests.exe"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Build 05: PWM Control (Interactive)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-I05_PWMControl/include",
+                "05_PWMControl/src/pwm_controller.c",
+                "05_PWMControl/src/simulator_main.c",
+                "-o",
+                "05_PWMControl/pwm_sim.exe"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Build 06: UART Command (Test)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-I06_UARTCommand/include",
+                "06_UARTCommand/src/uart_controller.c",
+                "06_UARTCommand/test/test_uart.c",
+                "-o",
+                "06_UARTCommand/run_tests.exe"
+            ],
+            "group": "build"
+        },
+        {
+            "label": "Build 06: UART Command (Interactive)",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "-g",
+                "-I06_UARTCommand/include",
+                "06_UARTCommand/src/uart_controller.c",
+                "06_UARTCommand/src/simulator_main.c",
+                "-o",
+                "06_UARTCommand/uart_sim.exe"
+            ],
+            "group": "build"
+        }
+    ]
+}
